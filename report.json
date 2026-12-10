@@ -1,0 +1,55 @@
+{
+  "services": [
+    {
+      "service": "db",
+      "error": 2,
+      "warning": 3
+    },
+    {
+      "service": "web",
+      "error": 2,
+      "warning": 5
+    },
+    {
+      "service": "payments",
+      "error": 1,
+      "warning": 1
+    },
+    {
+      "service": "auth",
+      "error": 1,
+      "warning": 2
+    }
+  ],
+  "billing": [
+    {
+      "team": "platform",
+      "total_cost": 1646.15,
+      "total_budget": 2050.0,
+      "over_budget": "No"
+    },
+    {
+      "team": "data",
+      "total_cost": 1700.8,
+      "total_budget": 1500.0,
+      "over_budget": "Yes"
+    },
+    {
+      "team": "analytics",
+      "total_cost": 665.1,
+      "total_budget": 1000.0,
+      "over_budget": "No"
+    },
+    {
+      "team": "payments",
+      "total_cost": 1961.05,
+      "total_budget": 1950.0,
+      "over_budget": "Yes"
+    }
+  ],
+  "malformed_log_lines": 2,
+  "busiest_minute": {
+    "minute": "2026-11-20 09:01",
+    "count": 2
+  }
+}
